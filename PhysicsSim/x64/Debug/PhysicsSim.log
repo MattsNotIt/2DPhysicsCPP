@@ -1,0 +1,7 @@
+﻿  PhysicsSim.cpp
+C:\Users\matth\source\repos\PhysicsSim\PhysicsSim\PhysicsSim.cpp(48,32): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\matth\source\repos\PhysicsSim\PhysicsSim\PhysicsSim.cpp(61,31): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\matth\source\repos\PhysicsSim\PhysicsSim\PhysicsSim.cpp(92,55): warning C4267: 'argument': conversion from 'size_t' to 'DWORD', possible loss of data
+  PhysicsSim.vcxproj -> C:\Users\matth\source\repos\PhysicsSim\x64\Debug\PhysicsSim.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
